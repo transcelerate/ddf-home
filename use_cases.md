@@ -38,6 +38,29 @@ organization must decide for itself if different, alternate approaches may work 
 3. This Version of the Use Case Library has been published to provide stakeholders with a chance to evaluate the Use Cases and related concepts set out herein and to provide feedback on how to improve and evolve these and other Use Cases and the related content. TransCelerate will publish an updated version of the Use Case Library as soon as 
 reasonably practicable after compiling and incorporated anticipated feedback from interested stakeholders.
 
+
+## DDF Value Framework
+The DDF Value Framework helps sponsors work out what potential value protocol digitalization could deliver for their organization, and the different paths to get there. A digital protocol turns manual, repeated study work into reusable data, and sponsors can start capturing value without changing how they author protocols today.
+The framework covers six use cases from this Library:
+- Design Study & Optimization Scores (Study-Experimental Concept)
+- Author Protocol (Study-Experimental Concept)
+- Render Stakeholder View (Study-Experimental Concept)
+- Study Build (Study Startup)
+- Interactive Response Technology (Study Startup)
+- Upload Study to Registry (Study Startup)
+
+For each use case, the framework describes the value drivers, measures a company can use to estimate its own value, industry baseline measures, considerations for improvement, and early results reported by adopters.
+
+Value comes through four shared mechanisms: design optimization and reuse; automated configuration; burden and clarity; and quality, compliance and risk. Organizations can start from any of four implementation pathways (Reuse, Compose, Convert or Create), or combine them, based on readiness and priorities.
+
+The framework is intended for executive decision makers, program leaders building a business case, and individual contributors who want to see results from early efforts.
+
+<i>Disclaimer: These use cases are things that can be accomplished through USDM.  However, everything discussed here may or may not also be achieved through non-USDM protocol standards.</i>
+
+<a target="_blank" href="https://github.com/transcelerate/ddf-home/blob/main/documents/use-cases/DDF_Value_Framework.pdf">Download the DDF Value Framework</a>.  
+
+<i>Note: Measures and baselines in the framework are illustrative. Organizations can measure value in other ways that better fit their goals, data and circumstances. Anecdotal reports of cost savings or increases in efficiencies are not necessarily replicable by other companies. USDM adoption is voluntary.</i>
+
 ## Feedback for the Use Cases
 Feedback and contributions are welcome to ensure it remains relevant and practical. Please click on the link below and leverage the form to submit your feedback.
 
