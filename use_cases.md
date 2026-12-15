@@ -57,7 +57,7 @@ The framework is intended for executive decision makers, program leaders buildin
 
 <i>Disclaimer: These use cases are things that can be accomplished through USDM.  However, everything discussed here may or may not also be achieved through non-USDM protocol standards.</i>
 
-<a target="_blank" href="https://github.com/transcelerate/ddf-home/blob/main/documents/use-cases/DDF_Value_Framework.pdf">Download the DDF Value Framework</a>.  
+<a target="_blank" href="documents/use-cases/DDF_Value_Framework.pdf">Download the DDF Value Framework</a>.  
 
 <i>Note: Measures and baselines in the framework are illustrative. Organizations can measure value in other ways that better fit their goals, data and circumstances. Anecdotal reports of cost savings or increases in efficiencies are not necessarily replicable by other companies. USDM adoption is voluntary.</i>
 
