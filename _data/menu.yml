@@ -2,11 +2,11 @@ docs_list_title: DDF Navigation Menu
 docs:
 - title: Home
   url: index.html
-- title: Getting Started
-  url: get-started.html
-- title: Tools & Resources
-  url: tools-resources.html
-- title: News & Events
-  url: news-events.html
-- title: Help & Support
-  url: help-support.html
+- title: Use Case Library
+  url: use_cases.html
+- title: Data Support
+  url: data_resources.html
+- title: Solution Provider Resources
+  url: scf.html
+- title: Reference Implementation Info
+  url: sdr-ri-codebase-access.html
