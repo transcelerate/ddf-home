@@ -4,7 +4,7 @@ description: Digital Enablement Hub for Digital Data Flow for Clinical Trial Pro
 # layout: home
 # To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
 ---
-# Welcome to Digital Data Flow (DDF) for Clinical Trial Protocols: Digital Enablement Hub
+# Digital Data Flow (DDF) for Clinical Trial Protocols: Digital Enablement Hub
 Digital Data Flow Initiative will help modernize clinical trials by enabling a digital workflow with protocol digitization. 
 
 Below are different websites sourcing specific content & resources.  Depending on where you are in the journey, please feel free to explore the different websites & their information. ​
